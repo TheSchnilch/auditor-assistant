@@ -4,8 +4,8 @@ A small set of files that guide an AI coding agent (for example Claude Code) on
 how to support you during a smart contract security audit.
 
 These reflect how I like an agent to work during an audit. They are a starting
-point, not gospel: adjust the rules and job definitions so the agent does what
-*you* want.
+point: adjust the rules and job definitions so the agent does what
+you want.
 
 ## What's here
 
